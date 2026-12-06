@@ -1,0 +1,1 @@
+package net.minecraft.world.entity.player; import net.minecraft.world.food.FoodData; public class Player extends net.minecraft.world.entity.LivingEntity { public FoodData food = new FoodData(); public FoodData getFoodData(){return food;} }

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "vexpath",
+  "version": "${version}",
+  "name": "VexPath",
+  "description": "Per-bot movement intelligence addon for VexBot 3.2.5: independent route choice, per-bot approach lanes, per-bot engagement, travel-facing body and head attention.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["vexpath.mc.VexPathMod"]
+  },
+  "mixins": ["vexpath.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "vexbot": "*"
+  }
+}

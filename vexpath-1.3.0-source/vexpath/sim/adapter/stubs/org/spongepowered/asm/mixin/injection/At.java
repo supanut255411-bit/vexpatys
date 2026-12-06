@@ -1,0 +1,1 @@
+package org.spongepowered.asm.mixin.injection; public @interface At { String value(); String target() default ""; int opcode() default -1; boolean remap() default true; int ordinal() default -1; Shift shift() default Shift.NONE; enum Shift { NONE, BEFORE, AFTER, BY } }

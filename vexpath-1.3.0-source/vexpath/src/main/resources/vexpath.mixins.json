@@ -1,0 +1,27 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "vexpath.mc.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "VexNavFieldAccess",
+    "VexNavStatics",
+    "VexNavMixin",
+    "ChaseSpreadMixin",
+    "SpreadOutMixin",
+    "SpreadOutStandoffMixin",
+    "PathFollowerMixin",
+    "PathFollowerBridgeMixin",
+    "SwordPvpLookMixin",
+    "SwordPvpSprintMixin",
+    "SwordPvpStandoffMixin",
+    "SwordPvpMeleeMixin",
+    "BunnyHopControllerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixinextras": {
+    "minVersion": "0.4.0"
+  }
+}
